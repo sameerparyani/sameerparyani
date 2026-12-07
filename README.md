@@ -1,16 +1,15 @@
-## Hi there 👋
+### Hi, I'm Sameer 👋
 
-<!--
-**sameerparyani/sameerparyani** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I build practical web tools, workflow automations, and hands-on hardware/STEM projects from Indore, India.
 
-Here are some ideas to get you started:
+#### Currently Building
+- **ATLAS:** A multi-month attendance tracking, logging, and mobile-ready PDF reporting web app powered by GitHub Pages and Google Apps Script.
+- **Workflow & Commerce Tools:** Lightweight scripts and browser interfaces for operational tracking and everyday utility.
+- **Hardware & Electronics:** Troubleshooting circuits, motors, and small-scale prototyping.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+#### Core Stack
+`HTML` · `CSS` · `JavaScript` · `Google Apps Script` · `GitHub Pages` · `Git`
+
+#### Connect
+- **LinkedIn:** [linkedin.com/in/sameer-paryani](https://linkedin.com/in/sameer-paryani)
+- **Email:** sameerparyani28@gmail.com
