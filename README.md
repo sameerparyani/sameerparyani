@@ -11,6 +11,7 @@ I build practical web tools, workflow automations, and hands-on hardware/STEM pr
 `HTML` · `CSS` · `JavaScript` · `Google Apps Script` · `GitHub Pages` · `Git`
 
 #### Connect
+- **Email:** sameerparyani28@gmail.com
 - **LinkedIn:** [linkedin.com/in/sameer-paryani](https://linkedin.com/in/sameer-paryani)
 - **Instagram:** [instagram.com/sameerparyani](https://instagram.com/sameerparyani)
-- **Email:** sameerparyani28@gmail.com
+
