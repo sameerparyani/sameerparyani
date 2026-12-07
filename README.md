@@ -1,6 +1,6 @@
 ### Hi, I'm Sameer 👋
 
-Builder from Indore, India working across web tools, workflow automation, Telegram bots, and DIY hardware. All terrain, always up to something.
+Builder from Indore, India working across web tools, workflow automation, Telegram bots, and DIY hardware. 
 
 ---
 
