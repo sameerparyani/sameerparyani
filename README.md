@@ -12,4 +12,5 @@ I build practical web tools, workflow automations, and hands-on hardware/STEM pr
 
 #### Connect
 - **LinkedIn:** [linkedin.com/in/sameer-paryani](https://linkedin.com/in/sameer-paryani)
+- **Instagram:** [instagram.com/sameerparyani](https://instagram.com/sameerparyani)
 - **Email:** sameerparyani28@gmail.com
