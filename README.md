@@ -6,7 +6,7 @@ Builder from Indore, India working across web tools, workflow automation, Telegr
 
 #### Software & Automation
 - **ATLAS** `Live` — Multi-month attendance tracking, logging, and mobile-formatted PDF reporting web app built with GitHub Pages and Google Apps Script. Actively deployed and maintained.
-- **ARCB** `In Progress` — Chat Bot for Telegram focused on fast, lightweight peer-to-peer matching and session management.
+- **IceBreak** `In Progress` — Chat Bot for Telegram focused on fast, lightweight peer-to-peer matching and session management.
 - **APSE** `Up Next` — Automated Product Sourcing Engine designed to compare listings across vendors and surface lowest-cost options automatically.
 
 #### Hardware & R&D
